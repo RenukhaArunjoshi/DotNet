@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Day03-OperatorsPractice")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+47f91104718825e173ce1428d3d8bad2532e4c86")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7c7226d22e985f5629ef5e723c4a189d47231784")]
 [assembly: System.Reflection.AssemblyProductAttribute("Day03-OperatorsPractice")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Day03-OperatorsPractice")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,10 +1,10 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Project\\HandsonExercises\\DeveloperProfile\\Day03-OperatorsPractice\\",
+  "WorkspaceRootPath": "C:\\Project\\HandsonExercises\\DotNet\\Day03-OperatorsPractice\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{0FF45F65-A509-4815-96CE-53DAC9C3898A}|Day03-OperatorsPractice.csproj|c:\\project\\handsonexercises\\developerprofile\\day03-operatorspractice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0FF45F65-A509-4815-96CE-53DAC9C3898A}|Day03-OperatorsPractice.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{CE606FA3-F66E-25F2-A743-E4557005169E}|Day03-OperatorsPractice.csproj|c:\\project\\handsonexercises\\dotnet\\day03-operatorspractice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE606FA3-F66E-25F2-A743-E4557005169E}|Day03-OperatorsPractice.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -36,11 +36,11 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Project\\HandsonExercises\\DeveloperProfile\\Day03-OperatorsPractice\\Program.cs",
+              "DocumentMoniker": "C:\\Project\\HandsonExercises\\DotNet\\Day03-OperatorsPractice\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "C:\\Project\\HandsonExercises\\DeveloperProfile\\Day03-OperatorsPractice\\Program.cs",
+              "ToolTip": "C:\\Project\\HandsonExercises\\DotNet\\Day03-OperatorsPractice\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAANAAAAAAAAAA==",
+              "ViewState": "AgIAABQAAAAAAAAAAAAqwCUAAAA2AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-07-16T11:07:44.767Z",
               "EditorCaption": ""
