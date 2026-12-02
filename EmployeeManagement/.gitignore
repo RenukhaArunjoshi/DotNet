@@ -1,0 +1,12 @@
+# Visual Studio local state
+.vs/
+*.user
+*.suo
+# Build output
+[Bb]in/
+[Oo]bj/
+# Local database files
+*.mdf
+*.ldf
+# Local secrets
+*.pubxml.user
