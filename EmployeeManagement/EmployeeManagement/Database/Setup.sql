@@ -1,0 +1,15 @@
+IF DB_ID(N'EmployeeDB') IS NULL CREATE DATABASE EmployeeDB;
+GO
+USE EmployeeDB;
+GO
+IF OBJECT_ID(N'dbo.Employees', N'U') IS NULL
+BEGIN
+ CREATE TABLE dbo.Employees (
+ EmployeeID INT IDENTITY(1,1) PRIMARY KEY,
+ EmployeeName NVARCHAR(100) NOT NULL,
+ Email NVARCHAR(254) NOT NULL,
+ Department NVARCHAR(50) NOT NULL,
+ Salary DECIMAL(18,2) NOT NULL CHECK (Salary >= 0)
+ );
+END;
+GO
