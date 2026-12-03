@@ -1,0 +1,7 @@
+{
+  "CustomerName": "Taylor Fiction",
+  "Email": "taylor@example.test",
+  "Amount": 15000,
+  "TermMonths": 48,
+  "Status": "Approved"
+}
